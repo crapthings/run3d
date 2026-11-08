@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.18.0",
   "engines": {
     "node": ">=24"
   },
@@ -18,38 +18,39 @@
     "@floating-ui/react": "^0.27.20",
     "@gsap/react": "^2.1.2",
     "@headlessui/react": "^2.2.10",
+    "@pmndrs/klipp": "^0.17.0",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
     "@react-three/postprocessing": "^3.2.2",
     "@react-three/rapier": "^2.2.0",
     "@recast-navigation/three": "^0.44.0",
-    "d3": "^7.9.1",
+    "d3": "^7.9.2",
     "fastnoise-lite": "^1.1.1",
-    "gsap": "^3.15.0",
+    "gsap": "^3.15.1",
     "howler": "^2.2.4",
-    "i18next": "^26.7.1",
+    "i18next": "^27.0.1",
     "i18next-browser-languagedetector": "^8.3.0",
     "koota": "^0.6.6",
     "math": "0.1.0",
-    "mediabunny": "^1.65.1",
+    "mediabunny": "^1.65.2",
     "navcat": "^0.4.1",
     "p5": "^2.3.4",
     "postprocessing": "^6.39.6",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "react-hotkeys-hook": "^5.3.3",
-    "react-i18next": "^17.1.11",
+    "react-i18next": "^18.0.0",
     "react-router": "^8.5.1",
     "recast-navigation": "^0.44.0",
     "three": "^0.187.0",
     "three-hex-tiling": "^0.1.5",
     "tsl-hex-tiling": "^0.1.1",
-    "zustand": "^5.0.16"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.4",
+    "@tailwindcss/vite": "^4.3.5",
     "@vitejs/plugin-react": "^6.2.1",
-    "tailwindcss": "^4.3.4",
-    "vite": "^8.3.5"
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.3.6"
   }
 }

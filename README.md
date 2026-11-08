@@ -31,13 +31,14 @@ Ordered by importance to the starter and typical usage, with core tools first an
 ### App foundation
 
 - [React and React DOM](https://github.com/react/react) — build and render the app UI.
-- [Vite](https://github.com/vitejs/vite) — runs the development server and builds the app.
+- [Vite](https://github.com/vitejs/vite) and [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react) — run the development server and build the React app.
 
 ### 3D scenes
 
 - [Three.js](https://github.com/mrdoob/three.js) — renders 3D scenes.
 - [React Three Fiber](https://github.com/pmndrs/react-three-fiber) — lets you build Three.js scenes with React.
 - [Drei](https://github.com/pmndrs/drei) — provides ready-made 3D helpers and controls.
+- [Klipp](https://github.com/pmndrs/klipp) — provides a virtual camera toolkit for Three.js and React Three Fiber.
 - [GSAP](https://github.com/greensock/GSAP) and [@gsap/react](https://github.com/greensock/react) — animate scene and UI properties with timelines and the `useGSAP` React hook.
 - [Postprocessing](https://github.com/pmndrs/postprocessing) and [@react-three/postprocessing](https://github.com/pmndrs/react-postprocessing) — add visual effects with React components.
 - [pmndrs/math](https://github.com/pmndrs/math) — provides math utilities for 3D work.
@@ -52,10 +53,10 @@ Ordered by importance to the starter and typical usage, with core tools first an
 
 ### Interface
 
-- [Tailwind CSS](https://github.com/tailwindlabs/tailwindcss) — styles the app.
+- [Tailwind CSS and @tailwindcss/vite](https://github.com/tailwindlabs/tailwindcss) — style the app and integrate Tailwind with Vite.
 - [Headless UI](https://github.com/tailwindlabs/headlessui) — provides accessible, unstyled React UI components.
 - [React Router](https://github.com/remix-run/react-router) — connects URLs to pages and handles navigation.
-- [react-i18next](https://react.i18next.com/) and [i18next](https://www.i18next.com/) — translate UI text, with browser language detection and a saved language preference.
+- [react-i18next](https://react.i18next.com/), [i18next](https://www.i18next.com/), and [i18next-browser-languagedetector](https://github.com/i18next/i18next-browser-languageDetector) — translate UI text, with browser language detection and a saved language preference.
 - [React Hotkeys Hook](https://github.com/JohannesKlauss/react-hotkeys-hook) — adds declarative keyboard shortcuts with a React hook.
 - [Floating UI](https://github.com/floating-ui/floating-ui) — positions menus, tooltips, and popovers.
 
