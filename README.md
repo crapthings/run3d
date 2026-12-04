@@ -1,6 +1,6 @@
 # run3d
 
-Create a 3D project in one command. The starter scene recreates the run3d icon with a green cube and speed lines, ready to edit.
+Create a 3D project in one command. The starter scene turns the run3d icon into a playable character with Ecctrl and Rapier.
 
 As models like GPT-6 Astra grow more capable at building 3D experiences, the distance from an idea to a working prototype keeps shrinking. I have new ideas every day, and I want to spend that energy creating. run3d brings my go-to tools for brainstorming and experimentation into one ready-to-use starter, so I can jump straight into building, testing ideas, and discovering what works.
 
@@ -16,7 +16,7 @@ pnpm dev
 
 Edit the components in `src/scenes` to make the starter scene your own. To install dependencies later, add `--skip-install` to the first command.
 
-Drag to orbit the scene, scroll to zoom, and right-drag to pan. Edit `src/scenes/index.jsx` for the scene and its settings.
+Move the green cube with WASD or the arrow keys, jump with Space, and hold Shift to run. The camera follows the cube. Drag to orbit and scroll to zoom. Edit `src/scenes/index.jsx` to customize the controls and scene.
 
 ## Languages
 
@@ -62,6 +62,7 @@ Ordered by importance to the starter and typical usage, with core tools first an
 
 ### Worlds and movement
 
+- [Ecctrl](https://github.com/pmndrs/ecctrl) — powers the default character's movement and jumping.
 - [React Three Rapier](https://github.com/pmndrs/react-three-rapier) — adds physics and collisions.
 - [Recast Navigation and @recast-navigation/three](https://github.com/isaac-mason/recast-navigation-js) — generate navmeshes and find paths in Three.js scenes.
 - [Navcat](https://github.com/isaac-mason/navcat) — builds and queries navmeshes in pure JavaScript, with Three.js helpers.

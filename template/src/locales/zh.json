@@ -1,5 +1,6 @@
 {
   "scene": {
-    "label": "交互式 3D 场景"
+    "label": "交互式 3D 场景",
+    "controls": "WASD / 方向键移动 · 空格跳跃 · 按住 Shift 跑步 · 拖动旋转视角 · 滚轮缩放"
   }
 }

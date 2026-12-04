@@ -1,5 +1,6 @@
 {
   "scene": {
-    "label": "Interactive 3D scene"
+    "label": "Interactive 3D scene",
+    "controls": "WASD / Arrow keys to move · Space to jump · Hold Shift to run · Drag to orbit · Scroll to zoom"
   }
 }

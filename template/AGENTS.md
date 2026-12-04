@@ -3,7 +3,7 @@
 ## Code Style
 
 - Follow JavaScript Standard Style (standard.js) when writing `.js` and `.jsx` files.
-- Explain each top-level declaration's purpose in a one-sentence comment; split it if one sentence cannot explain it clearly.
+- Do not write code comments. Express intent through precise names, clear structure, and explicit control flow, data flow, and side effects. Rewrite any code whose intent requires a comment.
 - Avoid overengineering: question whether each solution or abstraction is needed for current requirements before implementing it.
 - Use Tailwind utilities in React `className` instead of writing styles in `.css` files.
 - Use Zustand for shared state and actions; avoid prop drilling.

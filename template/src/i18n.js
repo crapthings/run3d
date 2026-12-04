@@ -4,7 +4,6 @@ import { initReactI18next } from 'react-i18next'
 import en from '@/locales/en.json'
 import zh from '@/locales/zh.json'
 
-// Keep the document language aligned with the active translation language.
 function updateDocumentLanguage (language) {
   document.documentElement.lang = language
 }
