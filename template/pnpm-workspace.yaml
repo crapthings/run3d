@@ -47,5 +47,7 @@ minimumReleaseAgeExclude:
   - "d3@7.9.1"
   - "mediabunny@1.65.1"
   - "tailwindcss@4.3.4"
-  - i18next@27.2.5
+  - i18next@27.2.5 || 27.2.13
   - tsl-hex-tiling@0.1.2
+  - "@pmndrs/klipp@0.20.0"
+  - vite@8.4.4
